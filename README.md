@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hello, I'm Gabriel Cedraz! 👋
 
-<!--
-**thecedro/thecedro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+My name is **Gabriel Cedraz**, and my primary interest is **learning**. I'm passionate about adding as much as I can to my repertoire to build myself up as a professional.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 **Currently Learning:** Exploring new technologies and concepts to enhance my skills.
+
+- 💡 **Interests:** Open to anything that broadens my knowledge and professional growth.
+  
+- 📫 **How to Reach Me:** gbr.cedraz@proton.me
+
+## The ultimate answer
+
+- 42 
+Answer to the Ultimate Question of Life, the Universe, and Everything.
+
+## GitHub Streak
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=austrolopithecus&theme=tokyonight&cache_seconds=3600" alt="Gabriel's GitHub streak" />
+</div>
