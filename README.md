@@ -18,5 +18,5 @@ Answer to the Ultimate Question of Life, the Universe, and Everything.
 ## GitHub Streak
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=thecedro&show_icons=true&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com/?user=thecedro&theme=tokyonight&timezone=America/Sao_Paulo" alt="Gabriel's GitHub streak" />
 </div>
